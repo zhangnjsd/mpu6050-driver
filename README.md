@@ -206,7 +206,7 @@ mpu6050_quaternion_t mpu6050_angle_to_quaternion(mpu6050_angle_data_t *angles);
 | WHO_AM_I read fails | Check I2C connection, verify GPIO pins in menuconfig |
 | Inaccurate angles | Calibrate Z-axis gyroscope offset, check sampling rate |
 | Angle drift over time | Increase complementary filter alpha value (closer to 1.0) |
-| Temperature dependent drift | Ensure device is powered for at least 30 seconds before use |
+| Temperature dependent drift | Ensure device is powered for at least 6 seconds before use |
 
 ### Example Output
 
@@ -424,7 +424,7 @@ mpu6050_quaternion_t mpu6050_angle_to_quaternion(mpu6050_angle_data_t *angles);
 | WHO_AM_I 读取失败 | 检查I2C连接，验证 menuconfig 中的GPIO引脚 |
 | 角度不准确 | 校准Z轴陀螺仪偏移，检查采样率 |
 | 长期角度漂移 | 增加互补滤波器 alpha 值（更接近1.0） |
-| 温度依赖漂移 | 确保设备使用前至少通电30秒 |
+| 温度依赖漂移 | 确保设备使用前至少通电6秒 |
 
 ### 示例输出
 
