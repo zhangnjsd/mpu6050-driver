@@ -1,0 +1,46 @@
+# Build directories
+build/
+dist/
+*.o
+*.a
+*.so
+*.exe
+*.out
+
+# CMake build artifacts
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.cmake
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# IDE
+.idea/
+.clion.source.xml
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# ESP-IDF
+sdkconfig.old
+.build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Temp files
+*.tmp
+*.bak
+*.swp
